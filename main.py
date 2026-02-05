@@ -41,8 +41,8 @@ def main():
         for sprite in updatable:
             sprite.update(dt)
         for asteroid in asteroids:
-            if asteroid.colides_with(player):
-                log_event("plauer_hit")
+            if asteroid.collides_with(player):
+                log_event("player_hit")
                 print("Game over!")
                 sys.exit()
         for sprite in drawable:
